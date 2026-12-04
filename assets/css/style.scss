@@ -5,12 +5,14 @@
 
 /* Desktop: widen cramped 670px/506px Merlot layout to a comfortable ~724px reading column */
 div.shell {
+  position: relative;
   width: 820px;
   max-width: calc(100% - 24px);
   box-sizing: border-box;
 }
 
 span.banner-fix {
+  left: 0;
   width: 100%;
 }
 
