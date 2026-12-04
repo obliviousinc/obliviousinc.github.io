@@ -16,16 +16,231 @@ blockquote {
   background-position: 0 5px;
 }
 
+/* Modern responsive mobile layout (replaces Merlot's fixed-640px mobile.css / non-screen.css) */
 @media only screen and (max-width: 640px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  div.shell {
+    width: 100%;
+    max-width: 640px;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  a#forkme_banner {
+    display: none;
+  }
+
+  header {
+    width: 100%;
+    max-width: 100%;
+    margin: 12px auto 0;
+    top: 0;
+    box-sizing: border-box;
+  }
+
+  header span.ribbon-inner {
+    border-width: 4px;
+    padding: 2px;
+  }
+
+  header h1 {
+    font-size: 1.55em;
+    line-height: 1.1;
+    padding: 12px 14px 4px;
+  }
+
+  header h2 {
+    font-size: 0.88em;
+    line-height: 1.35;
+    margin-top: 0;
+    padding: 2px 14px 12px;
+  }
+
+  header span.left-tail,
+  header span.right-tail,
+  span.banner-fix,
+  div#no-downloads {
+    display: none;
+  }
+
+  section#downloads {
+    display: block;
+    width: 92%;
+    height: auto;
+    padding-bottom: 0;
+    margin: 0 auto 16px;
+    background: #417090;
+    border: 2px solid #2f5570;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 2px 0 #bdb6ad;
+    box-sizing: border-box;
+  }
+
+  section#downloads span.inner {
+    display: flex;
+    width: 100%;
+  }
+
+  section#downloads a,
+  section#downloads a.zip,
+  section#downloads a.tgz {
+    float: none;
+    display: block;
+    flex: 1 1 50%;
+    width: auto;
+    height: auto;
+    padding: 9px 8px;
+    background: none;
+    font-size: 0.85em;
+    line-height: 1.25;
+    text-align: center;
+    color: #fff;
+    box-sizing: border-box;
+  }
+
+  section#downloads a.zip {
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+  }
+
+  section#downloads a:hover,
+  section#downloads a.zip:hover,
+  section#downloads a.tgz:hover {
+    background: rgba(0, 0, 0, 0.12);
+    text-decoration: none;
+  }
+
+  section#downloads a em {
+    font-size: 11px;
+    margin-bottom: 2px;
+    color: #c6e2f5;
+  }
+
+  section#main_content {
+    padding: 6px 4px 0;
+    min-height: 0;
+  }
+
+  .header-level-1 {
+    font-size: 1.5em;
+    margin: 0.6em 0 0.45em;
+    padding-bottom: 8px;
+  }
+
+  .header-level-2 {
+    font-size: 1.28em;
+    margin: 0.9em 0 0.45em;
+    padding-bottom: 6px;
+  }
+
+  .header-level-3 {
+    font-size: 1.15em;
+    margin: 16px 0 8px;
+  }
+
+  p, li, td, th, a {
+    overflow-wrap: break-word;
+  }
+
+  ul, ol {
+    padding-left: 1.2em;
+  }
+
   ul li {
-    padding-left: 26px;
-    background-size: 14px 18px;
-    background-position: left 14px;
+    padding-left: 16px;
+    background-size: 7px 9px;
+    background-position: left 8px;
   }
 
   blockquote {
-    padding-left: 44px;
-    background-size: 34px 26px;
-    background-position: 0 8px;
+    padding-left: 26px;
+    background-size: 17px 13px;
+    background-position: 0 5px;
+    margin: 14px 0;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    box-sizing: border-box;
+  }
+
+  table {
+    width: 100%;
+    font-size: 0.82em;
+    border-bottom-width: 2px;
+    margin: 12px 0;
+  }
+
+  th, td {
+    padding: 5px 6px;
+    border-width: 0 2px 2px 0;
+    word-break: break-word;
+  }
+
+  hr {
+    height: 18px;
+    background-size: auto 18px;
+    margin: 16px 0;
+  }
+
+  section#main_content > div > div[style*="float"] {
+    float: none !important;
+    margin: 6px 0;
+  }
+
+  pre {
+    font-size: 0.8em;
+    padding: 10px;
+  }
+
+  footer {
+    background: none;
+    padding-top: 24px;
+    margin: 16px auto 28px;
+    max-width: 100%;
+  }
+
+  footer span.left-tail,
+  footer span.right-tail {
+    display: none;
+  }
+
+  footer span.ribbon-inner {
+    border-width: 3px;
+    padding: 2px;
+  }
+
+  footer span.ribbon-inner p {
+    font-size: 0.85em;
+    line-height: 1.4;
+    padding: 10px 12px;
+  }
+
+  footer span.ribbon-inner a {
+    font-size: 1.05em;
+    display: inline;
+    bottom: 0;
+  }
+
+  footer > p {
+    margin-top: 12px;
+    font-size: 0.8em;
+  }
+
+  footer span.octocat {
+    width: 30px;
+    height: 30px;
+    background-size: 30px 30px;
+    margin-top: 10px;
   }
 }
