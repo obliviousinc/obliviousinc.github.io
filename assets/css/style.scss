@@ -3,19 +3,59 @@
 
 @import "{{ site.theme }}";
 
-/* Desktop: widen cramped 670px/506px Merlot layout to a comfortable ~724px reading column */
+/* Desktop: widen Merlot shell, banner, ramps, and footer proportionally (~696px reading column framed by 740px ramps) */
 div.shell {
-  width: 820px;
+  position: relative;
+  width: 860px;
   max-width: calc(100% - 24px);
   box-sizing: border-box;
 }
 
+header {
+  max-width: calc(100% - 70px);
+}
+
 span.banner-fix {
+  left: 0;
   width: 100%;
+  background-size: calc(100% - 120px) 19px;
+}
+
+section#downloads,
+div#no-downloads {
+  width: calc(100% - 120px);
+  background-size: 100% 160px;
+}
+
+section#downloads span.inner {
+  display: flex;
+}
+
+div#no-downloads span.inner {
+  width: 100%;
+  background-size: 100% 394px;
+}
+
+section#downloads a {
+  width: 50%;
+  background-size: 200% 394px;
+}
+
+section#downloads a.tgz {
+  background-position: 100% 0;
+}
+
+section#downloads a.tgz:hover {
+  background-position: 100% -197px;
 }
 
 section#main_content {
-  padding: 20px 48px 0;
+  padding: 20px 82px 0;
+}
+
+footer {
+  max-width: calc(100% - 110px);
+  background-size: calc(100% - 10px) 131px;
 }
 
 body {
