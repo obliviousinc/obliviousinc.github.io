@@ -28,7 +28,7 @@ Oily black fingers slide around her throat from behind and yank her backward thr
 
 With Fluke gone, Oblivious Inc. scrambles to finish the fight. Dewey revives a concussed, unconscious Timmy with *Healing Heart* and wildly beheads a mummy that stubbornly keeps swinging anyway. Albacore torches another with vulgar lightning -- triggering a **Havoc** Paradox that leaves a strange look in his eyes -- before sprinting down the side tunnel to rescue his bone knife and pin the last crawling corpse. Six mummies down, the party spots roughly 40 pounds of gold jewelry and *more* sarcophagi waiting deeper in the dark.
 
-> "I fucking hate magic." -- Sammy
+> "I fucking hate magic." -- Sammy, during the chaotic final moments of the fight
 
 * * *
 
