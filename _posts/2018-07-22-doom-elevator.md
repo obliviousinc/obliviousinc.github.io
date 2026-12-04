@@ -39,7 +39,7 @@ Returning to the Greasemobile, Timmy (Mind), Dewey (Life), and Albacore (Prime) 
 
 > "Don't say 'of course' like suddenly you're just gonna randomly get off an elevator in hell and I'm supposed to know it's you! It's fucking terrifying down here, you bitches!" -- Sammy, in a less mild panic
 
-As leathery wings and cackling close in overhead, Sammy opens Older Sammy's envelope, pulls out an enchanted Magic Marker, and finally looks at the obelisk -- spotting names like **Larry West** before signing his own. He collapses as his magic snaps back online. The group wakes up in the camper (Timmy mid-groping by a fleeing Applewhite), Dewey patches Sammy up with *Healing Heart*, the bone knife settles down, and with Sammy's second Awakening complete, the Greasemobile officially becomes a **Sanctum**.
+As leathery wings and cackling close in overhead, Sammy opens Older Sammy's envelope, pulls out an enchanted Magic Marker, and finally looks at the obelisk -- spotting names like **Larry West** before signing his own. He collapses as his magic snaps back online. The trio wakes up in the camper (Timmy mid-groping by a fleeing Applewhite), Dewey patches a still-sleeping Sammy up with *Healing Heart*, the bone knife settles down, and with Sammy's second Awakening complete, the Greasemobile officially becomes a **Sanctum**.
 
 * * *
 
