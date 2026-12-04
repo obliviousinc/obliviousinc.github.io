@@ -14,7 +14,7 @@ layout: default
 
 ## Session Summary
 
-Fresh off surviving Kingmaker's scouring trap -- and Sammy's failed attempt to steal a getaway car without the keys -- Oblivious Inc. begins the long hike up the mountain after Adustus. Before they set off, Fluke introduces the party to [Tass](https://whitewolf.fandom.com/wiki/Tass), the solidified mana crystals left around the tree, which Albacore practices channeling before stashing the spares in his fanny pack. With a newly legged Kingmaker pushed to the front of the marching order, Fluke finally admits she works for the **[Guardians of the Veil](https://whitewolf.fandom.com/wiki/Guardians_of_the_Veil)**, the secret-police-turned-internal-affairs sect of mage society -- though she bristles at Dewey's characterization of her day job.
+Fresh off surviving Kingmaker's scouring trap -- and Sammy's failed attempt to steal a getaway car without the keys -- Oblivious Inc. begins the long hike up the mountain after Adustus. Before they set off, Fluke introduces the party to [Tass](https://whitewolf.fandom.com/wiki/Tass_%28MTAw%29), the solidified mana crystals left around the tree by Kingmaker's scouring, which Albacore practices channeling before stashing the spares in his fanny pack. With a newly legged Kingmaker pushed to the front of the marching order, Fluke finally admits she works for the **[Guardians of the Veil](https://whitewolf.fandom.com/wiki/Guardians_of_the_Veil)**, the secret-police-turned-internal-affairs sect of mage society -- though she bristles at Dewey's characterization of her day job.
 
 > An assassin for fun? That's called a serial killer.
 
