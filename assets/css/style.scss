@@ -3,6 +3,37 @@
 
 @import "{{ site.theme }}";
 
+/* Desktop: widen cramped 670px/506px Merlot layout to a comfortable ~724px reading column */
+div.shell {
+  width: 820px;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+}
+
+span.banner-fix {
+  width: 100%;
+}
+
+section#main_content {
+  padding: 20px 48px 0;
+}
+
+body {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  box-sizing: border-box;
+}
+
+section#main_content > p > img:only-child {
+  display: block;
+  margin: 14px auto;
+}
+
 /* Fix Merlot bullet chevron & blockquote graphic overlap (including under Dark Reader / high-DPI) */
 ul li {
   padding-left: 16px;
