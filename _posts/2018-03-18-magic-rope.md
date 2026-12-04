@@ -23,7 +23,7 @@ When the next wave of sarcophagus lids explodes open, the party naturally priori
 * Sammy lobs a muriatic acid bomb into a stirring sarcophagus while Albacore dampens the blast with *Control Sound*.
 * Dewey sprints for the 50-foot exit shaft, pocketing **two ornate knives** along the way before slipping near the top, dislocating his shoulder, and tying off a rope.
 * Timmy botches a search roll, tumbles straight into an open sarcophagus, and uses *Voice from Afar* from inside it to project *"Fuck your mother"* in Atlantean down the far end of the tunnel, successfully luring two mummies away.
-* Sammy lights the WD-40 trail -- tripping into his own puddle in the process -- and then shatters a burning mummy's hip and spine with his spiked bat (*"because they don't lie"*).
+* Sammy lights the WD-40 trail -- tripping into his own puddle in the process -- and then shatters a burning mummy's hip (*"because they don't lie"*) and spine with his spiked bat.
 
 Albacore yanks Timmy out of the sarcophagus like a "20-pound sack of potatoes" and spots glowing tethers running from the remaining mummies deep into the earth: a potency-8 Death ritual sustained from somewhere far below. Wisely declining to try dispelling it, the party scrambles up Dewey's rope. Sammy casts the Fate [Rote](https://whitewolf.fandom.com/wiki/Rote_%28MTAw%29) (a pre-memorized spell formula) *Lucky Coin* on the rope to steady their climb, though it wears off before his own turn -- leaving him dangling with a dislocated shoulder (the group's second of the night), spiked bat still in hand.
 
