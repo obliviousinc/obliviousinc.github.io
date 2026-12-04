@@ -14,9 +14,9 @@ layout: default
 
 ## Session Summary
 
-Fresh off surviving Kingmaker's scouring trap -- and Sammy's failed attempt to steal a getaway car without the keys -- Oblivious Inc. begins the long hike up the mountain after Adustus. Before they set off, Fluke introduces the party to [Tass](https://whitewolf.fandom.com/wiki/Tass_%28MTAw%29), the solidified mana crystals left around the tree by Kingmaker's scouring, which Albacore practices channeling before stashing the spares in his fanny pack. With a newly legged Kingmaker pushed to the front of the marching order, Fluke finally admits she works for the **[Guardians of the Veil](https://whitewolf.fandom.com/wiki/Guardians_of_the_Veil)**, the secret-police-turned-internal-affairs sect of mage society -- though she bristles at Dewey's characterization of her day job.
+Fresh off surviving Kingmaker's scouring trap -- and Sammy's failed attempt to steal a getaway car without the keys -- Oblivious Inc. begins the long hike up the mountain after Adustus. Before they set off, Fluke introduces the party to [Tass](https://whitewolf.fandom.com/wiki/Tass_%28MTAw%29), the solidified mana crystals left around the tree by Kingmaker's spell, which Albacore practices channeling before stashing the spares in his fanny pack. With a newly legged Kingmaker pushed to the front of the marching order, Fluke finally admits she works for the **[Guardians of the Veil](https://whitewolf.fandom.com/wiki/Guardians_of_the_Veil)**, the secret-police-turned-internal-affairs sect of mage society -- though she bristles at Dewey's characterization of her day job.
 
-> An assassin for fun? That's called a serial killer.
+> An assassin for fun? That's called a serial killer. -- Fluke
 
 Meanwhile, Albacore and Dewey quietly decide not to mention the new Artifact chalk and Familiar they picked up during their Awakenings. Fluke turns the steep trek into an impromptu field seminar, coaching the newly minted mages on how to sense reality without accidentally casting spells every time they daydream:
 
