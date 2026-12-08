@@ -10,7 +10,7 @@ layout: default
 
 # Session 25: Dreaming Diggers
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Beg](/assets/img/hdr/beg.jpg)
 
 ## Session Summary
 
