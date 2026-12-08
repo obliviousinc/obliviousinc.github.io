@@ -10,6 +10,8 @@ layout: default
 
 # Session 16: Six Footer
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Picking up just outside the **Lake Mendota** boathouse in Shorewood Hills, **Sammy** -- sitting on a single health box -- resigns himself to limping toward the invisible grease-powered camper in retreat. Inside the boathouse, panicked non-human shrieking erupts as the trapped creatures pound against the walls. **Timmy** calls **Sodom** at Paradigm Solutions for backup, only to be told shadow-beast cleanup is a Guardians of the Veil problem; he's subsequently put on hold, where [*The Girl from Ipanema*](https://en.wikipedia.org/wiki/The_Girl_from_Ipanema) plays.
