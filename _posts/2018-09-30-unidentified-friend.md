@@ -10,7 +10,7 @@ layout: default
 
 # Session 21: Unidentified Friend
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Cthulhu](/assets/img/hdr/cthulhu.jpg)
 
 ## Session Summary
 
