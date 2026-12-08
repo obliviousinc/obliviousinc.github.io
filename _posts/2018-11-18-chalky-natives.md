@@ -10,7 +10,7 @@ layout: default
 
 # Session 24: Chalky Natives
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Body](/assets/img/hdr/body.jpg)
 
 ## Session Summary
 
