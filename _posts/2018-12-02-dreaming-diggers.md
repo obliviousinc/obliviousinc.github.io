@@ -10,6 +10,8 @@ layout: default
 
 # Session 25: Dreaming Diggers
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Deep in the stifling tunnels, Oblivious Inc. tries to track the missing student east using **Sammy**'s Time postcognition -- only to overshoot a hidden junction. **Timmy**'s Space magic insists a corridor *should* go north, which he tests by walking straight into a brick wall. **Albacore** diagnoses a potent Death illusion masking the passage and spends 50 miserable minutes dispelling it with Prime, cooling the air by 40 degrees while a heat-exhausted Sammy solves the problem by taking his pants off entirely.
