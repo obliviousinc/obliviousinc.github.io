@@ -10,7 +10,7 @@ layout: default
 
 # Session 17: Doom Elevator
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Dark](/assets/img/hdr/dark.jpg)
 
 ## Session Summary
 
