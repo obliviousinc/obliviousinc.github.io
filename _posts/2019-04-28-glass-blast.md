@@ -10,7 +10,7 @@ layout: default
 
 # Session 32: Glass Blast
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Shrooms](/assets/img/hdr/shrooms.jpg)
 
 ## Session Summary
 
