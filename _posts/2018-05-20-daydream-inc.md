@@ -10,7 +10,7 @@ layout: default
 
 # Session 14: Daydream Inc.
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Pipe](/assets/img/hdr/pipe.jpg)
 
 ## Session Summary
 
