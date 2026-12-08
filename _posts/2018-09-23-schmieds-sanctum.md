@@ -10,7 +10,7 @@ layout: default
 
 # Session 20: Schmied's Sanctum
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Cherry](/assets/img/hdr/cherry.jpg)
 
 ## Session Summary
 
