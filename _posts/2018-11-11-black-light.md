@@ -10,6 +10,8 @@ layout: default
 
 # Session 23: Black Light
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Nursing aggravated wounds from **Schmied's Sanctum**, Oblivious Inc. takes a rare breather outside **Paradigm Solutions** to unpack their loot and their new biology.
