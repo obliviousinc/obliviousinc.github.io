@@ -10,7 +10,7 @@ layout: default
 
 # Session 19: Towering Conglomeration
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Amalg](/assets/img/hdr/amalg.jpg)
 
 ## Session Summary
 
