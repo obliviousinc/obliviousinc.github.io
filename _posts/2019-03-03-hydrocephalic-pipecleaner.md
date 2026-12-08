@@ -10,6 +10,8 @@ layout: default
 
 # Session 30: Hydrocephalic Pipecleaner
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Outside **Paradigm Solutions**, **Albacore** sizes up the mindless **Exarch** dog in the **Greasemobile** and deduces it is a throwaway vessel with no digestive tract and about a week to live. As **Echo** ushers everyone out of the rain, Albacore retrieves the 30,000-year-old **Arc Spear** from **Sammy** and conceals it in the pinnacle of Mage security: a reusable Copps grocery tote bag. Inside, **Sodom** and **Auntie Bellum** watch over a sleeping **Dogwood**, while Albacore sneaks a hand into his tote to pry at a crystal, confirming the ring only restores magic when assembled as a whole.
