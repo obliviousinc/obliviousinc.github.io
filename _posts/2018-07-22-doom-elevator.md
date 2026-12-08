@@ -10,6 +10,8 @@ layout: default
 
 # Session 17: Doom Elevator
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Picking up immediately after **Dewey** accidentally drops **Sammy** to the floor of the invisible grease-powered camper, **Stu** buys the party some noisy cover by riling up a neighborhood chorus of Shorewood Hills poodles and yorkies. Inside, Sammy is out cold -- and his mind is somewhere else entirely.
