@@ -10,6 +10,8 @@ layout: default
 
 # Session 20: Schmied's Sanctum
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Inside **Paradigm Solutions,** **Echo** welcomes the group out of the cold while **Dewey** patches up **Sammy**'s wounds. They meet **Marduk**, another **Free Council** mage (from a cabal called **The Fifth Third**) with a patchwork face and a honeycomb cluster of neck divots he declines to explain.
