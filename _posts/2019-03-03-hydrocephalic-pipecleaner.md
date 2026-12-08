@@ -10,7 +10,7 @@ layout: default
 
 # Session 30: Hydrocephalic Pipecleaner
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Stairs](/assets/img/hdr/stairs.jpg)
 
 ## Session Summary
 
