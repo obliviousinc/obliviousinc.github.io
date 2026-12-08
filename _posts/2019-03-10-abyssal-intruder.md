@@ -10,6 +10,8 @@ layout: default
 
 # Session 31: Abyssal Intruder
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Oblivious Inc. trails **Valley High** up the **Paradigm Solutions** stairwell as every footstep he takes erupts in illusory violet flames, gravel, red beetles, toenails, and the occasional [Yu-Gi-Oh!](https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Trading_Card_Game) card or bag of ceramic denture teeth, which **Albacore** dutifully pockets.
