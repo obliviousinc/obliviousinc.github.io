@@ -10,6 +10,8 @@ layout: default
 
 # Session 32: Glass Blast
 
+![Shrooms](/assets/img/hdr/shrooms.jpg)
+
 ## Session Summary
 
 Oblivious Inc. deals with the messy aftermath of shredding **Dead Rat**: pieces of the Abyssal candle-beast have scattered across Madison -- some tunneling underground, others rocketing skyward, and the former head (*"Mr. Head and Shoulders"*) continues trundling northwest toward Lake Mendota. Timmy uses *Greater Beast Control* to make two dog-sized chunks waddle together and glop into one slightly smarter, still-confused lump, while **Albacore**'s *Unseen Hand* slips right off the escaping head-piece's gross, off-white skin.

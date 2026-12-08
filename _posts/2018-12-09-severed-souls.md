@@ -10,6 +10,8 @@ layout: default
 
 # Session 26: Severed Souls
 
+![Bloody](/assets/img/hdr/bloody.jpg)
+
 ## Session Summary
 
 Back in the sweltering cavern beneath Madison, Oblivious Inc. wastes no time turning **Applewhite** into a cautionary tale. **Timmy** unleashes five poisonous spiders from his box while **Dewey** casts *Human Minion* -- an experience likened to *"sliding your hand into a glove made of rotten meat"* -- forcing Applewhite to drop his Glock, sit down, and shut up. **Sammy**, announcing he will do *"the only rational thing and cut his hands off,"* whiffs with his rusting titanium glaive, crane-kicks Applewhite in the face, and somehow loses the glaive to his target's death grip before executing a celebratory cartwheel to get it back.

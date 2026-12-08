@@ -10,6 +10,8 @@ layout: default
 
 # Session 21: Unidentified Friend
 
+![Cthulhu](/assets/img/hdr/cthulhu.jpg)
+
 ## Session Summary
 
 Beneath the Thai Pavilion, Oblivious Inc. steps through **Timmy**'s portal into **Schmied**'s extradimensional Sanctum: a checkerboard room of sand and moss lined with thousands of wall holes hiding ominously glinting metal. The exits promptly slam shut and a 60-second clockwork lever starts ticking down.

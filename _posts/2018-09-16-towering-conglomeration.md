@@ -10,6 +10,8 @@ layout: default
 
 # Session 19: Towering Conglomeration
 
+![Amalg](/assets/img/hdr/amalg.jpg)
+
 ## Session Summary
 
 Mid-morning outside **Paradigm Solutions**, **Sodom** is minding his own business in front of his red car when an eight-to-nine-foot-tall pile of emaciated limbs, cracked stone-like faces, and ten-thousand-year-old lake muck ambushes him from the shadows. Immediately diagnosed by the table as a [Katamari Damacy](https://en.wikipedia.org/wiki/Katamari_Damacy) ball -- or a [rat king](https://en.wikipedia.org/wiki/Rat_king) made of vampires -- the creature tears open Sodom's back and kicks off a frantic street brawl between the invisible grease-mobile and **Rubber Nun's Cupcake Shack**.

@@ -10,6 +10,8 @@ layout: default
 
 # Session 12: Human Caterpillar
 
+![Windows](/assets/img/hdr/windows.jpg)
+
 ## Session Summary
 
 With no passports and a pickup full of crypt loot, Oblivious Inc. kicks off the night at the [Sault Ste. Marie](https://www.google.com/maps/search/?api=1&query=Sault+Ste.+Marie) border crossing by outsourcing their smuggling to a Teamsters contact named **Tony** -- and to Dewey's spirit familiar, **Stu**. When Tony quotes a few hours to haul Dewey's truck across, Sammy convinces Dewey to have an invisible Stu poke the man in the butt. One spectral violation later, Tony agrees to drop the pickup at **Denny's** immediately, while the party sneaks across the border inside a **Mom's Maple Syrup** truck (whose crates list high-fructose corn syrup as the first ingredient).
