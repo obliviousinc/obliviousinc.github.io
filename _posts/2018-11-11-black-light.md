@@ -10,7 +10,7 @@ layout: default
 
 # Session 23: Black Light
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Red](/assets/img/hdr/red.jpg)
 
 ## Session Summary
 
