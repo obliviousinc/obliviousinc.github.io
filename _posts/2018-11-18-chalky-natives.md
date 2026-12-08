@@ -10,6 +10,8 @@ layout: default
 
 # Session 24: Chalky Natives
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Before descending into the steam tunnels -- a stifling, 120-degree, 25-mile utility network of "unknown age" beneath Science Hall and [Bascom Hall](https://en.wikipedia.org/wiki/Bascom_Hall) -- the group prepares. **Timmy** casts *Not a Number* (7 successes) to max out **Dewey** and **Sammy**'s Weaponry ratings, then invites Sammy to reach into his **spider box**. Sammy keeps his nerve and pulls out a freshly woven **spider-silk shirt** that downgrades 1 lethal damage to bashing each round.
