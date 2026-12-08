@@ -10,7 +10,7 @@ layout: default
 
 # Session 31: Abyssal Intruder
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Puke](/assets/img/hdr/puke.jpg)
 
 ## Session Summary
 
