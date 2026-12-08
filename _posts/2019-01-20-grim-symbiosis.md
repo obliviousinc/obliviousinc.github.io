@@ -10,7 +10,7 @@ layout: default
 
 # Session 28: Grim Symbiosis
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Flame](/assets/img/hdr/flame.jpg)
 
 ## Session Summary
 
