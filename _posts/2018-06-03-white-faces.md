@@ -10,7 +10,7 @@ layout: default
 
 # Session 15: White Faces
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Splat](/assets/img/hdr/splat.jpg)
 
 ## Session Summary
 
