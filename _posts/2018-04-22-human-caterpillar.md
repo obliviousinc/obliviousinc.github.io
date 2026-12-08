@@ -10,7 +10,7 @@ layout: default
 
 # Session 12: Human Caterpillar
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Mage](/assets/img/hdr/windows.jpg)
 
 ## Session Summary
 
