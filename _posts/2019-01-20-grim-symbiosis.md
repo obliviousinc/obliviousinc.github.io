@@ -10,6 +10,8 @@ layout: default
 
 # Session 28: Grim Symbiosis
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 With **Dewey**'s arm still jammed through **Timmy**'s Space portal into the dog-form **Exarch**, the creature goes limp and the cavern's second sun winks out. Around the party, burning vampires and mind-controlled humans lock into a grim, ecstatic symbiosis while Dewey's worm-conjured dragon wastes away like *"Smaug on heroin."*
