@@ -10,7 +10,7 @@ layout: default
 
 # Session 16: Six Footer
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Skull](/assets/img/hdr/skull.jpg)
 
 ## Session Summary
 
