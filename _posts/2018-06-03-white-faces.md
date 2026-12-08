@@ -10,6 +10,8 @@ layout: default
 
 # Session 15: White Faces
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Following the trail of naked cadavers through Madison, Oblivious Inc. parks their grease-powered camper at a cul-de-sac on **Tally Ho Lane** in [Shorewood Hills](https://en.wikipedia.org/wiki/Shorewood_Hills,_Wisconsin). Not eager to advertise a bio-diesel eyesore in a two-million-dollar neighborhood, **Albacore** turns the camper invisible, and the party stacks up their usual Mage Armor spells before following flattened grass past a lakeside mansion to a dock and a pitch-black boathouse on Lake Mendota.
