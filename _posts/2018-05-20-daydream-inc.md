@@ -10,6 +10,8 @@ layout: default
 
 # Session 14: Daydream Inc.
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 Oblivious Inc. runs some practical errands in Madison. **Dewey** buys flak jackets for the whole party at a surplus store, gets his Awakening's water-tower Watchtower tattooed onto his forearm as a Life tool, and strings a bear claw from the Spine onto a necklace. **Timmy** pawns crypt gold for a military-grade laptop and consecrates it as a Free Council tool using incense, a fresh Windows 10 install, a [NetHack](https://en.wikipedia.org/wiki/NetHack) run (dying to kobold poison on floor five), and ten Reddit upvotes. **Sammy** picks up lockpicks and a gunsmithing kit, while **Albacore** dedicates his golden crypt dagger as an Obrimos tool and floats the idea of imbuing a "mana bong" to share Mana.
