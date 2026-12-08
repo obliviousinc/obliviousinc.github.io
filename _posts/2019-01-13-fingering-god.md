@@ -10,7 +10,7 @@ layout: default
 
 # Session 27: Fingering God
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Faces](/assets/img/hdr/faces.jpg)
 
 ## Session Summary
 
