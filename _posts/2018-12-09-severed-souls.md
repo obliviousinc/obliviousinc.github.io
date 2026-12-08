@@ -10,7 +10,7 @@ layout: default
 
 # Session 26: Severed Souls
 
-![Mage](/assets/img/hdr/mage.jpg)
+![Bloody](/assets/img/hdr/bloody.jpg)
 
 ## Session Summary
 
