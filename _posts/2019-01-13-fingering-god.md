@@ -10,6 +10,8 @@ layout: default
 
 # Session 27: Fingering God
 
+![Mage](/assets/img/hdr/mage.jpg)
+
 ## Session Summary
 
 **Sammy** immediately rewinds three seconds with *Shifting Sands* to undo his botched *Destroy Bindings* cast. Pulling out his orb for the do-over, he manages only to daze **Timmy** while triggering a Paradox **Havoc** that sends a skittering blue spark escaping from **Dewey**'s 2,500-year-old bone dagger.
