@@ -18,6 +18,8 @@ Following the trail of naked cadavers through Madison, Oblivious Inc. parks thei
 
 With **Stu** still jogging over from Bayshore Apartments (Dewey forgot he sent him on foot thirty minutes ago), the party breaches the boathouse anyway. Inside, there is no floor over ten feet of dark water -- only an analog-dial-covered metal chair, a wall-sized brass gong, and **six white-faced cadavers** staring up from just beneath the surface before reaching for the dock.
 
+![Mendota](/assets/img/mendota.jpg)
+
 Before anyone can swing, two trench-coat-wearing mages -- **Applewhite** and **Angrist** -- row up from the next dock over, blazing in Albacore's Prime sight "with the light of 5,000 suns."
 
 > "Guys, watch out, I think it's God." -- Albacore
