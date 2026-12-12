@@ -18,6 +18,8 @@ Oblivious Inc. runs some practical errands in Madison. **Dewey** buys flak jacke
 
 After **Valley High** refuses to put Sammy in mortal peril to force a re-Awakening -- noting that roughly a quarter of Madison's police force is [Adamantine Arrow](https://whitewolf.fandom.com/wiki/Adamantine_Arrow), currently on "sick leave" in Sudbury -- the party visits **Daydream**, a musty bookstore off State Street leaking magical glitter. Its proprietor, **Philippa**, is a brisk, Mind-enhanced [Mysterium](https://whitewolf.fandom.com/wiki/Mysterium) chemist who warns them away from the Seers of the Throne, confirms the blood-bathing Merovingians were practitioners, and explains that Sammy's refusal to participate in his "Oz" Awakening makes him closer to a Sleepwalker than a Sleeper. He will need a different catalyst to bridge the [Abyss](https://whitewolf.fandom.com/wiki/Abyss_%28MTAw%29) back to the [Supernal Realm](https://whitewolf.fandom.com/wiki/Supernal_Realm).
 
+![Philippa](/assets/img/npc/sm/philippa1.jpg)
+
 Tipped off that an isthmus morgue was recently emptied, the party drives back to **Bayshore Apartments** in daylight. Apartment 401 is a half-hearted cleanup -- Dewey promptly steps in a stray piece of liver under a radiator -- with no crime-scene tape and ~15 catatonic residents standing in the basement with Mind-magic bubbles around their heads. While Timmy's laptop runs a newly invented **Purposeful AI** spell to scrape every local webcam and backup camera for "dead-looking naked people," Sammy tests whether punching a catatonic man wakes him up (it does not) and readies his glaive as Albacore dispels the bubble on an older woman.
 
 > "I am ready to kill her if this goes poorly." -- Glaive Boy

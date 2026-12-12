@@ -32,6 +32,8 @@ While Timmy's Purposeful AI narrows the victims' last known paths to [Science Ha
 
 Ring it he does, unlocking the ability to see 45-degree beams of *black light* piercing the building from somewhere off-Earth and swarming over the campus sky. Albacore and Timmy ring it too (while Dewey abstains), and Valley High tries it in the lobby only to be struck pitch-black blind until Albacore dispels his Mage Sight.
 
+![Campus](/assets/img/campus.jpg)
+
 Outside Science Hall, dozens of black beams converge on a 50-yard patch of ground and bind a furious tree spirit. Naturally, Sammy decides to test the perimeter.
 
 > "Hey guys, I'll be right back. I'm gonna walk out into the middle of it and flick off towards the direction the beams are emanating." -- Sammy, while striding into a cluster of ominous black-light beams from space, earning +1 XP for bravery

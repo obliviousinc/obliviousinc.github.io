@@ -29,6 +29,8 @@ Leaving Kingmaker to his canine fate, the party climbs the last wind-scoured str
 
 > "If you live another hundred years, you may never see another place that wants to kill you this much." -- Fluke
 
+![Doom](/assets/img/dfd.jpg)
+
 Exploring the graveyard's edge -- after Sammy fumbles a test rock directly onto Dewey's toe -- the group finds thousands of petrified wooden gravestones clustered impossibly tight over solid granite, bearing the dead woodsman's scribbly handwriting. At the entrance stands a massive dead tree with a torn noose dangling from a lower branch, soaked in centuries of hangings.
 
 > "What's up, tree?" -- Timmy
