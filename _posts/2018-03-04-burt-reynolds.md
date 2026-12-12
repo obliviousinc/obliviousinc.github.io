@@ -28,6 +28,8 @@ Inside, the furniture has turned to stone, with chairs eerily turned to face the
 
 Albacore fails to peer into [Twilight](https://whitewolf.fandom.com/wiki/Twilight_%28CofD%29) -- the ghostly layer of reality overlapping the physical world -- so Sammy picks the trapdoor's padlock and the group descends a fifty-foot granite shaft. (Sammy thoughtfully drops the rope down for reuse, then climbs freehand and bends two fingers catching himself.) A smooth tunnel lined with blank stone slabs ends at a massive, cold, pillowy wall of breathing flesh. After Fluke dodges Sammy's attempt to shove her into it, Sammy plants his own hands into the heaving wall -- just as six stone slabs crack open behind them, and six withered, gold-ringed, mummified arms reach up from the floor.
 
+![Burt](/assets/img/burt.jpg)
+
 * * *
 
 ## Session Experience Tally
