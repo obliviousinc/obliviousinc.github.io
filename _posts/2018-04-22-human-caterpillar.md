@@ -24,9 +24,13 @@ Reunited with their camper -- "Old Betty," aka the **Greasemobile** -- at Denny'
 
 Hitching Dewey's pickup to a U-Haul trailer behind the camper, Sammy drives the "human caterpillar of trucks" seven hours straight, rolling into Madison around midnight. Paradigm Solutions' grand lobby is still active, guarded by **Sodom**, a towering tattooed receptionist who seals the desk in a sound-dampening spell and splits the party.
 
+![Sodom](/assets/img/npc/sm/sodom2.jpg)
+
 #### Upstairs: Sammy & Valley High
 
 Refusing the elevator, Sammy takes a handleless stairwell labeled **B1 through B185** to the fourth floor, past three unresponsive cubicle workers whose shoulders feel like stone. In a corner office, **Valley High** -- a smiling man in a white suit -- waves a wooden crucifix over Sammy's head, diagnoses him as "half a mage," and warns that finishing his interrupted Awakening will require the same kind of trauma that started it.
+
+![Sodom](/assets/img/npc/sm/valley1.jpg)
 
 > "I don't trust them. Taking the stairs." -- Sammy, rejecting the Paradigm Solutions elevator
 
