@@ -20,6 +20,8 @@ Single file, the mages descend into the dark, pipe-choked tunnels. **Dewey** bot
 
 > "Get the heckin' heck out of here, you ding-dang ghost!" -- Stu the Brave
 
+![Steam](/assets/img/steam.jpg)
+
 Sammy charges the fog with his glaive, only for five **chalk-covered figures** -- ancient Native Americans predating the [Ho-Chunk](https://en.wikipedia.org/wiki/Ho-Chunk), wielding stone hatchets -- to ambush the party from both directions at a T-junction. **Albacore** takes 1 bashing and 4 lethal damage (including three axes between the shoulder blades) before erupting a blinding fireball from the insulated steam pipes with *Transform Energy* and "ninja rolling" around the corner. His next attempt at *Transform Energy* for stadium-bright light rolls 1 success and plunges the junction into total darkness instead.
 
 > "I have two fucking axes in me! I'm a fucking librarian!" -- Albacore protesting the opening ambush
